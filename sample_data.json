@@ -1,0 +1,164 @@
+
+{
+  "project": {
+    "title": "PROPOSAL FOR WASTEWATER TREATMENT PROCESS OPTIMISATION AND INSTRUMENTATION IMPROVEMENTS",
+    "print_title": "WASTEWATER TREATMENT PROCESS OPTIMISATION PROGRAMME",
+    "theme": "citrus",
+    "start_date": "2027-01-01",
+    "calendar": {
+      "working_days": [0, 1, 2, 3, 4, 5, 6],
+      "holidays": [],
+      "shade_weekends": true
+    },
+    "layout": {
+      "row_height": 28,
+      "show_float": false,
+      "show_link_labels": false
+    },
+    "schedule_status": "Preliminary / indicative 2-month programme (January - February 2027). Durations are indicative and subject to technical review and approval.",
+    "notes": [
+      "Illustrative programme covering wastewater process assessment, hydraulic improvements, instrumentation upgrades and operational commissioning.",
+      "Programme period: 1 January - 26 February 2027.",
+      "Activities are grouped into preliminary assessment, process improvement implementation and commissioning.",
+      "All dates, Days ranges, float and critical path are computed by gantt.py; change durations and predecessors here and re-run.",
+      "The lifecycle covers implementation, operational verification and a six-month post-completion monitoring period."
+    ]
+  },
+  "tasks": [
+    {
+      "id": "A1",
+      "name": "Site Survey and Existing Infrastructure Assessment",
+      "phase": "Work Package A: Technical Assessment and Preliminary Works",
+      "phase_code": "A",
+      "duration": 4,
+      "predecessors": [],
+      "progress": 0,
+      "chart_note": "Conduct site inspections and document existing wastewater treatment infrastructure."
+    },
+    {
+      "id": "A2",
+      "name": "Hydraulic and Process Performance Assessment",
+      "phase": "Work Package A: Technical Assessment and Preliminary Works",
+      "phase_code": "A",
+      "duration": 6,
+      "predecessors": [],
+      "progress": 0,
+      "chart_note": "Evaluate hydraulic performance, flow distribution and treatment process conditions."
+    },
+    {
+      "id": "A3",
+      "name": "Instrumentation and Equipment Preparation",
+      "phase": "Work Package A: Technical Assessment and Preliminary Works",
+      "phase_code": "A",
+      "duration": 6,
+      "start_no_earlier_than": "2027-01-02",
+      "predecessors": [],
+      "progress": 0,
+      "chart_note": "Prepare instrumentation, equipment and materials required for implementation."
+    },
+    {
+      "id": "B1",
+      "name": "Inlet Works and Flow Distribution Improvements",
+      "phase": "Work Package B: Process Optimisation and Infrastructure Improvements",
+      "phase_code": "B",
+      "duration": 33,
+      "predecessors": ["A1", "A2", "A3"],
+      "progress": 0,
+      "chart_note": "Undertake approved improvements to inlet structures, flow channels and distribution arrangements."
+    },
+    {
+      "id": "B2",
+      "name": "Instrumentation and Process Monitoring Upgrades",
+      "phase": "Work Package B: Process Optimisation and Infrastructure Improvements",
+      "phase_code": "B",
+      "duration": 39,
+      "predecessors": ["B1SS+3d"],
+      "progress": 0,
+      "chart_note": "Install and configure approved flow measurement and process monitoring equipment."
+    },
+    {
+      "id": "C1",
+      "name": "Minor Civil Works and Site Reinstatement",
+      "phase": "Work Package C: Commissioning, Verification and Handover",
+      "phase_code": "C",
+      "duration": 8,
+      "predecessors": ["B2FS-6d"],
+      "progress": 0,
+      "chart_note": "Complete associated minor civil works, reinstate affected areas and inspect completed installations."
+    },
+    {
+      "id": "C2",
+      "name": "System Testing and Operational Commissioning",
+      "phase": "Work Package C: Commissioning, Verification and Handover",
+      "phase_code": "C",
+      "duration": 4,
+      "predecessors": ["C1"],
+      "progress": 0,
+      "chart_note": "Test instrumentation, verify system operation and commission completed improvements."
+    },
+    {
+      "id": "C3",
+      "name": "Technical Documentation and Handover",
+      "phase": "Work Package C: Commissioning, Verification and Handover",
+      "phase_code": "C",
+      "duration": 2,
+      "predecessors": ["C2"],
+      "progress": 0,
+      "chart_note": "Submit technical documentation, commissioning records and completed works for handover."
+    }
+  ],
+  "lifecycle": {
+    "title": "WASTEWATER TREATMENT PROCESS OPTIMISATION PROGRAMME - PROJECT LIFE CYCLE",
+    "start_month": "2027-01",
+    "sections": [
+      {
+        "name": "Implementation",
+        "style": "activity",
+        "items": [
+          {
+            "id": "L1",
+            "name": "Mobilization and Technical Assessment",
+            "start": 1,
+            "months": 1
+          },
+          {
+            "id": "L2",
+            "name": "Process and Hydraulic Improvements",
+            "start": 1,
+            "months": 2
+          },
+          {
+            "id": "L3",
+            "name": "Instrumentation Installation",
+            "start": 2,
+            "months": 2
+          },
+          {
+            "id": "L4",
+            "name": "System Integration and Verification",
+            "start": 3,
+            "months": 3
+          },
+          {
+            "id": "L5",
+            "name": "Testing and Substantial Completion",
+            "start": 5,
+            "months": 2
+          }
+        ]
+      },
+      {
+        "name": "Post-Completion",
+        "style": "post",
+        "items": [
+          {
+            "id": "L6",
+            "name": "Operational Monitoring and Defects Correction Period",
+            "start_after": "L5",
+            "months": 6
+          }
+        ]
+      }
+    ]
+  }
+}
